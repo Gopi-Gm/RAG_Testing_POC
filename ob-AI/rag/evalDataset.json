@@ -1,0 +1,50 @@
+[
+  {
+    "id": "arch-hexagonal",
+    "question": "How is hexagonal architecture used across OpenBank microservices?",
+    "expectedSources": ["docs/adr/0002-hexagonal-architecture-per-service.md", "ARCHITECTURE.md"],
+    "expectedTerms": ["hexagonal", "domain", "port"]
+  },
+  {
+    "id": "kafka-outbox",
+    "question": "How does transactional outbox work for Kafka events in OpenBank?",
+    "expectedSources": ["docs/adr/0003-transactional-outbox-for-kafka.md", "docs/adr/0013-shared-outbox-in-openbank-libs.md"],
+    "expectedTerms": ["outbox", "kafka"]
+  },
+  {
+    "id": "db-per-service",
+    "question": "How are Postgres databases and Flyway migrations organized per service?",
+    "expectedSources": ["docs/adr/0009-postgres-per-service.md"],
+    "expectedTerms": ["postgres", "service"]
+  },
+  {
+    "id": "savings-goal-sql",
+    "question": "What database table or columns are created in the savings goal migration?",
+    "expectedSources": ["openbank-account-service/src/main/resources/db/migration/V13__savings_goal.sql"],
+    "expectedTerms": ["savings", "table"]
+  },
+  {
+    "id": "opa-authz",
+    "question": "How is OPA used for fine-grained authorization?",
+    "expectedSources": ["docs/adr/0018-opa-for-fine-grained-authz.md", "docs/adr/0034-unified-opa-authz-mcp-and-rest.md"],
+    "expectedTerms": ["opa", "authorization"]
+  },
+  {
+    "id": "e2e-testplan-auth",
+    "question": "How does stubbed E2E authentication work in ob-e2e?",
+    "expectedSources": ["ob-e2e/prompts/testplan.md", "ob-e2e/pages/LoginPage.ts"],
+    "expectedTerms": ["auth", "login"]
+  },
+  {
+    "id": "ledger-golden-source",
+    "question": "Why is the ledger treated as the golden source and balance as a projection?",
+    "expectedSources": ["docs/adr/0039-ledger-as-golden-source-balance-as-projection.md"],
+    "expectedTerms": ["ledger", "balance", "projection"]
+  },
+  {
+    "id": "out-of-scope-shopify",
+    "question": "How do I configure Shopify GraphQL storefront cart discounts?",
+    "outOfScope": true,
+    "maxOutOfScopeConfidencePct": 70
+  }
+]

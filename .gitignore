@@ -1,0 +1,12 @@
+.playwright-mcp/
+node_modules/
+.env
+auth/*.json
+reports/
+playwright-report/
+test-results/
+allure-results/
+*.log
+__pycache__/
+.venv/
+venv/
